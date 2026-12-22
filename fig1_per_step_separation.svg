@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="410" viewBox="0 0 980 410" font-family="Segoe UI, Arial, sans-serif">
+<rect width="980" height="410" fill="#FFFFFF"/>
+<rect width="980" height="6" fill="#0B6E6E"/>
+<text x="32" y="34" font-size="15" font-weight="700" fill="#142230">Figure 1. Per-step error separation: rel_l2(C, k) − rel_l2(B, k) across primary window (steps 1–20)</text>
+<text x="32" y="52" font-size="11" fill="#526575">Thin curves: individual trajectories · Bold curve: split median · Both arms identical at step 1 (0.000000)</text>
+<text x="72" y="64" font-size="11.5" font-weight="700" fill="#142230">same_re_holdout (Re = 50k) · primary_5_24</text>
+<rect x="72" y="74" width="410" height="264" fill="#FFFFFF" stroke="#D5E0E6" stroke-width="1"/>
+<line x1="72" y1="338.0" x2="482" y2="338.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="64" y="341.5" text-anchor="end" font-size="9.5" fill="#526575">-0.0071</text>
+<line x1="72" y1="272.0" x2="482" y2="272.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="64" y="275.5" text-anchor="end" font-size="9.5" fill="#526575">-0.0006</text>
+<line x1="72" y1="206.0" x2="482" y2="206.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="64" y="209.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0059</text>
+<line x1="72" y1="140.0" x2="482" y2="140.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="64" y="143.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0125</text>
+<line x1="72" y1="74.0" x2="482" y2="74.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="64" y="77.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0190</text>
+<line x1="72" y1="266.1" x2="482" y2="266.1" stroke="#142230" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="72.0" y1="338" x2="72.0" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="72.0" y="355" text-anchor="middle" font-size="9.5" fill="#526575">1</text>
+<line x1="158.3" y1="338" x2="158.3" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="158.3" y="355" text-anchor="middle" font-size="9.5" fill="#526575">5</text>
+<line x1="266.2" y1="338" x2="266.2" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="266.2" y="355" text-anchor="middle" font-size="9.5" fill="#526575">10</text>
+<line x1="374.1" y1="338" x2="374.1" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="374.1" y="355" text-anchor="middle" font-size="9.5" fill="#526575">15</text>
+<line x1="482.0" y1="338" x2="482.0" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="482.0" y="355" text-anchor="middle" font-size="9.5" fill="#526575">20</text>
+<text x="277.0" y="372" text-anchor="middle" font-size="10.5" font-weight="600" fill="#243442">Forecast step k</text>
+<polyline fill="none" stroke="#2B5C8F" stroke-width="1.6" opacity="0.82" points="72.0,266.1 93.6,264.7 115.2,263.5 136.7,262.2 158.3,260.9 179.9,260.0 201.5,258.9 223.1,257.6 244.6,256.1 266.2,254.6 287.8,253.3 309.4,252.4 330.9,251.8 352.5,251.5 374.1,251.5 395.7,251.5 417.3,251.3 438.8,250.9 460.4,250.1 482.0,249.2"/>
+<text x="82" y="390" font-size="9.5" font-weight="600" fill="#2B5C8F">traj 5</text>
+<polyline fill="none" stroke="#0B6E6E" stroke-width="1.6" opacity="0.82" points="72.0,266.1 93.6,266.0 115.2,266.0 136.7,265.9 158.3,265.9 179.9,265.9 201.5,265.9 223.1,265.9 244.6,265.8 266.2,265.7 287.8,265.6 309.4,265.4 330.9,265.3 352.5,265.1 374.1,264.9 395.7,264.6 417.3,264.3 438.8,264.0 460.4,263.7 482.0,263.4"/>
+<text x="140" y="390" font-size="9.5" font-weight="600" fill="#0B6E6E">traj 17</text>
+<polyline fill="none" stroke="#7C6A9A" stroke-width="1.6" opacity="0.82" points="72.0,266.1 93.6,265.7 115.2,265.2 136.7,264.3 158.3,263.2 179.9,261.8 201.5,260.0 223.1,258.0 244.6,255.6 266.2,252.9 287.8,249.9 309.4,246.8 330.9,243.7 352.5,240.6 374.1,237.7 395.7,235.1 417.3,233.0 438.8,231.4 460.4,230.5 482.0,230.1"/>
+<text x="198" y="390" font-size="9.5" font-weight="600" fill="#7C6A9A">traj 20</text>
+<polyline fill="none" stroke="#B85A1B" stroke-width="1.6" opacity="0.82" points="72.0,266.1 93.6,267.1 115.2,269.8 136.7,269.2 158.3,257.5 179.9,247.5 201.5,264.8 223.1,277.0 244.6,291.6 266.2,307.0 287.8,320.5 309.4,323.7 330.9,329.8 352.5,330.3 374.1,326.7 395.7,315.8 417.3,308.2 438.8,305.1 460.4,297.3 482.0,276.4"/>
+<text x="256" y="390" font-size="9.5" font-weight="600" fill="#B85A1B">traj 29</text>
+<polyline fill="none" stroke="#142230" stroke-width="2.6" points="72.0,266.1 93.6,265.8 115.2,265.6 136.7,265.1 158.3,262.1 179.9,260.9 201.5,262.4 223.1,261.9 244.6,261.0 266.2,260.2 287.8,259.4 309.4,258.9 330.9,258.5 352.5,258.3 374.1,258.2 395.7,258.1 417.3,257.8 438.8,257.4 460.4,256.9 482.0,256.3"/>
+<circle cx="72.0" cy="266.1" r="4.0" fill="#142230"/>
+<line x1="72.0" y1="266.1" x2="72.0" y2="222.1" stroke="#142230" stroke-width="0.9" opacity="0.65"/>
+<text x="76.0" y="218.1" font-size="9" font-weight="700" fill="#142230">k=1: B=C (0)</text>
+<text x="327" y="390" font-size="9.5" font-weight="700" fill="#142230">— Median</text>
+<text x="540" y="64" font-size="11.5" font-weight="700" fill="#142230">shifted_re_test (Re = 100k) · primary_5_24</text>
+<rect x="540" y="74" width="410" height="264" fill="#FFFFFF" stroke="#D5E0E6" stroke-width="1"/>
+<line x1="540" y1="338.0" x2="950" y2="338.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="532" y="341.5" text-anchor="end" font-size="9.5" fill="#526575">-0.0071</text>
+<line x1="540" y1="272.0" x2="950" y2="272.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="532" y="275.5" text-anchor="end" font-size="9.5" fill="#526575">-0.0006</text>
+<line x1="540" y1="206.0" x2="950" y2="206.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="532" y="209.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0059</text>
+<line x1="540" y1="140.0" x2="950" y2="140.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="532" y="143.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0125</text>
+<line x1="540" y1="74.0" x2="950" y2="74.0" stroke="#E2E8EC" stroke-width="1"/>
+<text x="532" y="77.5" text-anchor="end" font-size="9.5" fill="#526575">+0.0190</text>
+<line x1="540" y1="266.1" x2="950" y2="266.1" stroke="#142230" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="540.0" y1="338" x2="540.0" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="540.0" y="355" text-anchor="middle" font-size="9.5" fill="#526575">1</text>
+<line x1="626.3" y1="338" x2="626.3" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="626.3" y="355" text-anchor="middle" font-size="9.5" fill="#526575">5</text>
+<line x1="734.2" y1="338" x2="734.2" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="734.2" y="355" text-anchor="middle" font-size="9.5" fill="#526575">10</text>
+<line x1="842.1" y1="338" x2="842.1" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="842.1" y="355" text-anchor="middle" font-size="9.5" fill="#526575">15</text>
+<line x1="950.0" y1="338" x2="950.0" y2="342" stroke="#526575" stroke-width="1"/>
+<text x="950.0" y="355" text-anchor="middle" font-size="9.5" fill="#526575">20</text>
+<text x="745.0" y="372" text-anchor="middle" font-size="10.5" font-weight="600" fill="#243442">Forecast step k</text>
+<polyline fill="none" stroke="#2B5C8F" stroke-width="1.6" opacity="0.82" points="540.0,266.1 561.6,265.6 583.2,265.2 604.7,264.7 626.3,264.5 647.9,264.3 669.5,264.0 691.1,263.6 712.6,262.9 734.2,262.1 755.8,260.9 777.4,259.0 798.9,255.8 820.5,250.5 842.1,242.4 863.7,230.2 885.3,212.2 906.8,185.7 928.4,147.7 950.0,94.6"/>
+<text x="550" y="390" font-size="9.5" font-weight="600" fill="#2B5C8F">traj 0</text>
+<polyline fill="none" stroke="#0B6E6E" stroke-width="1.6" opacity="0.82" points="540.0,266.1 561.6,266.1 583.2,265.9 604.7,265.7 626.3,265.3 647.9,264.6 669.5,263.5 691.1,262.0 712.6,260.6 734.2,259.6 755.8,259.0 777.4,256.5 798.9,253.3 820.5,250.9 842.1,246.9 863.7,243.3 885.3,239.5 906.8,235.3 928.4,229.8 950.0,222.3"/>
+<text x="608" y="390" font-size="9.5" font-weight="600" fill="#0B6E6E">traj 1</text>
+<polyline fill="none" stroke="#7C6A9A" stroke-width="1.6" opacity="0.82" points="540.0,266.1 561.6,266.0 583.2,265.8 604.7,265.7 626.3,265.6 647.9,265.4 669.5,265.3 691.1,265.3 712.6,265.5 734.2,266.1 755.8,267.1 777.4,268.0 798.9,268.2 820.5,267.4 842.1,266.5 863.7,265.8 885.3,262.9 906.8,256.4 928.4,246.8 950.0,237.9"/>
+<text x="666" y="390" font-size="9.5" font-weight="600" fill="#7C6A9A">traj 2</text>
+<polyline fill="none" stroke="#B85A1B" stroke-width="1.6" opacity="0.82" points="540.0,266.1 561.6,264.6 583.2,261.3 604.7,257.5 626.3,254.5 647.9,252.0 669.5,248.4 691.1,246.0 712.6,242.4 734.2,241.1 755.8,241.6 777.4,243.1 798.9,245.7 820.5,245.9 842.1,243.5 863.7,240.3 885.3,235.5 906.8,227.2 928.4,214.7 950.0,195.9"/>
+<text x="724" y="390" font-size="9.5" font-weight="600" fill="#B85A1B">traj 3</text>
+<polyline fill="none" stroke="#142230" stroke-width="2.6" points="540.0,266.1 561.6,265.8 583.2,265.5 604.7,265.2 626.3,264.9 647.9,264.4 669.5,263.7 691.1,262.8 712.6,261.8 734.2,260.8 755.8,260.0 777.4,257.7 798.9,254.6 820.5,250.7 842.1,245.2 863.7,241.8 885.3,237.5 906.8,231.2 928.4,222.3 950.0,209.1"/>
+<circle cx="540.0" cy="266.1" r="4.0" fill="#142230"/>
+<line x1="540.0" y1="266.1" x2="540.0" y2="222.1" stroke="#142230" stroke-width="0.9" opacity="0.65"/>
+<text x="544.0" y="218.1" font-size="9" font-weight="700" fill="#142230">k=1: B=C (0)</text>
+<text x="795" y="390" font-size="9.5" font-weight="700" fill="#142230">— Median</text>
+</svg>

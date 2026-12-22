@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="410" viewBox="0 0 980 410" font-family="Segoe UI, Arial, sans-serif">
+<rect width="980" height="410" fill="#FFFFFF"/>
+<rect width="980" height="6" fill="#0B6E6E"/>
+<text x="32" y="34" font-size="15" font-weight="700" fill="#142230">Figure 2. Paired pooled error contrasts across all 16 holdout trajectory-windows</text>
+<text x="32" y="52" font-size="11" fill="#526575">Teal circles: B − A (output cleanup) · Ochre/crimson circles: C − B (feedback) · Diamonds: block median · Shaded band: ±0.001 practical bar</text>
+<rect x="278" y="86" width="662" height="244" fill="#FFFFFF" stroke="#D5E0E6" stroke-width="1"/>
+<rect x="382.4" y="86" width="65.8" height="244" fill="#F1F5F7"/>
+<line x1="415.4" y1="86" x2="415.4" y2="330" stroke="#E2E8EC" stroke-width="1"/>
+<text x="415.4" y="347" text-anchor="middle" font-size="9.5" fill="#526575">+0.000</text>
+<line x1="579.9" y1="86" x2="579.9" y2="330" stroke="#E2E8EC" stroke-width="1"/>
+<text x="579.9" y="347" text-anchor="middle" font-size="9.5" fill="#526575">+0.005</text>
+<line x1="744.5" y1="86" x2="744.5" y2="330" stroke="#E2E8EC" stroke-width="1"/>
+<text x="744.5" y="347" text-anchor="middle" font-size="9.5" fill="#526575">+0.010</text>
+<line x1="909.0" y1="86" x2="909.0" y2="330" stroke="#E2E8EC" stroke-width="1"/>
+<text x="909.0" y="347" text-anchor="middle" font-size="9.5" fill="#526575">+0.015</text>
+<line x1="415.4" y1="86" x2="415.4" y2="330" stroke="#142230" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="609.0" y="368" text-anchor="middle" font-size="10.5" font-weight="600" fill="#243442">Pooled relative L2 error difference (negative = lower error)</text>
+<text x="266" y="112.5" text-anchor="end" font-size="10.2" font-weight="700" fill="#142230">same_re_holdout (50k) | primary_5_24</text>
+<text x="266" y="127.5" text-anchor="end" font-size="9" fill="#526575">Primary (decision rule)</text>
+<circle cx="406.4" cy="106.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="317.5" cy="126.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.3" cy="106.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="419.0" cy="126.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.1" cy="106.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="483.0" cy="126.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.0" cy="106.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="452.3" cy="126.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<polygon points="415.1,100.5 421.1,106.5 415.1,112.5 409.1,106.5" fill="#0B6E6E" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="435.6,120.5 441.6,126.5 435.6,132.5 429.6,126.5" fill="#B85A1B" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="278" y="147.5" width="662" height="60" fill="#F8FAFB" opacity="0.5"/>
+<text x="266" y="173.5" text-anchor="end" font-size="10.2" font-weight="700" fill="#142230">shifted_re_test (100k) | primary_5_24</text>
+<text x="266" y="188.5" text-anchor="end" font-size="9" fill="#526575">Primary (decision rule)</text>
+<circle cx="414.9" cy="167.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="556.1" cy="187.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="406.5" cy="167.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="471.1" cy="187.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="413.6" cy="167.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="431.7" cy="187.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="406.6" cy="167.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="501.3" cy="187.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<polygon points="410.1,161.5 416.1,167.5 410.1,173.5 404.1,167.5" fill="#0B6E6E" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="486.2,181.5 492.2,187.5 486.2,193.5 480.2,187.5" fill="#B85A1B" stroke="#FFFFFF" stroke-width="1"/>
+<text x="266" y="234.5" text-anchor="end" font-size="10.2" font-weight="700" fill="#142230">same_re_holdout (50k) | secondary_65_84</text>
+<text x="266" y="249.5" text-anchor="end" font-size="9" fill="#526575">Secondary (descriptive)</text>
+<circle cx="410.5" cy="228.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="689.9" cy="248.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.3" cy="228.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="421.4" cy="248.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.1" cy="228.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="447.0" cy="248.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="415.3" cy="228.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="416.4" cy="248.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<polygon points="415.2,222.5 421.2,228.5 415.2,234.5 409.2,228.5" fill="#0B6E6E" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="434.2,242.5 440.2,248.5 434.2,254.5 428.2,248.5" fill="#B85A1B" stroke="#FFFFFF" stroke-width="1"/>
+<rect x="278" y="269.5" width="662" height="60" fill="#F8FAFB" opacity="0.5"/>
+<text x="266" y="295.5" text-anchor="end" font-size="10.2" font-weight="700" fill="#142230">shifted_re_test (100k) | secondary_65_84</text>
+<text x="266" y="310.5" text-anchor="end" font-size="9" fill="#526575">Secondary (descriptive)</text>
+<circle cx="415.1" cy="289.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="435.2" cy="309.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="381.9" cy="289.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="890.6" cy="309.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="414.7" cy="289.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="579.7" cy="309.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<circle cx="409.0" cy="289.5" r="4.0" fill="#0B6E6E" opacity="0.72"/>
+<circle cx="720.0" cy="309.5" r="4.0" fill="#B83232" opacity="0.72"/>
+<polygon points="411.9,283.5 417.9,289.5 411.9,295.5 405.9,289.5" fill="#0B6E6E" stroke="#FFFFFF" stroke-width="1"/>
+<polygon points="649.8,303.5 655.8,309.5 649.8,315.5 643.8,309.5" fill="#B85A1B" stroke="#FFFFFF" stroke-width="1"/>
+<circle cx="720" cy="72" r="4" fill="#0B6E6E"/><text x="729" y="76" font-size="9.5" fill="#243442">B − A (cleanup)</text>
+<circle cx="828" cy="72" r="4" fill="#B83232"/><text x="837" y="76" font-size="9.5" fill="#243442">C − B (feedback)</text>
+</svg>

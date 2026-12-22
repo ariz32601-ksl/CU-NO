@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this companion, please cite the Experiment 0 preprint below."
+title: "CU-NO: Experiment 0 Reproducibility Companion"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Chun
+    affiliation: "Kunpeng Sovereign Lab"
+    orcid: "https://orcid.org/0009-0008-4128-2071"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Scoring Cleanup Is Not Closed-Loop Feedback: Isolating Inference-Time Leray Projection Effects in Autoregressive Neural Operators"
+  authors:
+    - family-names: Tang
+      given-names: Chun
+      affiliation: "Kunpeng Sovereign Lab"
+      orcid: "https://orcid.org/0009-0008-4128-2071"
+  year: 2026
+  doi: "10.5281/zenodo.25470954"
+  url: "https://zenodo.org/records/25470954"
+  notes: "Experiment 0 pilot study (preprint)."
